@@ -1,7 +1,7 @@
 {
- "version": "RC12.5",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_5.zip",
- "sha256": "6b706b95716c52e4587cd5ebe210685c811fddabba582e614fe61c3b38cf9c06",
- "notes": "RC12.5: the update address is built in, so START.cmd updates automatically from now on. Includes everything in RC12.4.",
- "sig": "221c7b97effe0f0a98875225e7bf80a19db0b14664cd775398da2573a74981b390c8fa3baf21c0d8edc7455fde02ce7c3f28034d82b65d2b1399fe417f34be0c"
+ "version": "RC12.8",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_8.zip",
+ "sha256": "915f521b22fb25ddc8ac87d545da6a13ed336b297315a914d09431d285b018de",
+ "notes": "RC12.8: much lower CPU use (button OCR skipped when nothing changed, slower polling in menus, capped OCR threads, below-normal priority on Windows). Includes everything in RC12.6 and RC12.7.",
+ "sig": "e2620cc74e2c8102a39ba45e176043c942a9d00e3b4c80b391408c0eb2e987eace2441c702f5907b84c6672479db43dfd88443782b69c07bd136cf68d1b9af05"
 }
