@@ -1,7 +1,7 @@
 {
- "version": "RC12.9",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_9.zip",
- "sha256": "828c50de04c92bb8732dff6def9db956c7ea97cfabde118fe7a977dd22330a69",
- "notes": "RC12.9: two-turn plan and opponent scenarios, Draft pick help, Deck Lab notes, Rewards panel, more meta cards. Includes RC12.8.",
- "sig": "d4bacef022250bb52986275f11936085893157546ad80b35f1cfd2b9c8b172155499ad8ca7ba061970b458b2191e3744629aa6872c7b270b56d06e327917f004"
+ "version": "RC12.10",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_10.zip",
+ "sha256": "53779d2f2bc7bfea54311bf72b5e9e476238f8bb79231ae2bf470a81d0c06a7d",
+ "notes": "RC12.10: final-turn snap safety (three unchecked SNAP: YES paths closed) and 29 more cards simulated (Odin, Absorbing Man, Mordred, Starbrand, Laufey, Destroyer and others). Includes RC12.9.",
+ "sig": "ccecdecce63803376c5fe18686133816c50bc0fcdd8945ca0a886488cdd0dcb087e6676c605425cead259007b1e6673e0bbee11228a9dd1e891df7515b403502"
 }
