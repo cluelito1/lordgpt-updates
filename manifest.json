@@ -1,7 +1,7 @@
 {
- "version": "RC12.8",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_8.zip",
- "sha256": "915f521b22fb25ddc8ac87d545da6a13ed336b297315a914d09431d285b018de",
- "notes": "RC12.8: much lower CPU use (button OCR skipped when nothing changed, slower polling in menus, capped OCR threads, below-normal priority on Windows). Includes everything in RC12.6 and RC12.7.",
- "sig": "e2620cc74e2c8102a39ba45e176043c942a9d00e3b4c80b391408c0eb2e987eace2441c702f5907b84c6672479db43dfd88443782b69c07bd136cf68d1b9af05"
+ "version": "RC12.9",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_9.zip",
+ "sha256": "828c50de04c92bb8732dff6def9db956c7ea97cfabde118fe7a977dd22330a69",
+ "notes": "RC12.9: two-turn plan and opponent scenarios, Draft pick help, Deck Lab notes, Rewards panel, more meta cards. Includes RC12.8.",
+ "sig": "d4bacef022250bb52986275f11936085893157546ad80b35f1cfd2b9c8b172155499ad8ca7ba061970b458b2191e3744629aa6872c7b270b56d06e327917f004"
 }
