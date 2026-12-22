@@ -1,7 +1,7 @@
 {
- "version": "RC12.28",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_28.zip",
- "sha256": "4693e38577f6bc3d8e95963c77b912ed7ba9881b46a52e0daca41b9504bc537b",
- "notes": "RC12.28: better opponent guesses, cards that use your real deck, hand and board, and nine more locations simulated from the cards on screen.",
- "sig": "892ad41b7fb3cd4ab151b093556dec12394023461e89378f9e37176934fd2b4946bb9bed723714a1721abd7b9919e624792dfe2d70f55319390174f5f6cfec0c"
+ "version": "RC12.29",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_29.zip",
+ "sha256": "7179492cf005b2c0cfb8b4bc7b1923c9ed108c5e2897e08f09facb63f67802e5",
+ "notes": "Location bonuses stay when cards are destroyed (Klaw, Mister Fantastic, Omega Red, Iron Man). The Infinaut counts as certain when your last two boards prove he can be played. Colossus and Omega Red exact when read.",
+ "sig": "ecee7941eca74cda1e59179812e97db30b932fbd07e9aba3dd501a68f5cb36e0feb5fea96e6ee034bb92b9954fa15d243c293785aaaaf664036f3d2d9dc0c300"
 }
