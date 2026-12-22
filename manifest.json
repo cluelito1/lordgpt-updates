@@ -1,7 +1,7 @@
 {
- "version": "RC12.15",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_15.zip",
- "sha256": "f1ffe81e48efd35b5558b7f1e5a9f021fac3ff8f82b5fc25f732457318a83020",
- "notes": "The window no longer freezes while the screen is read. New cards get their own deck ideas in Best for you. Your deck name always shows at the bottom. Snap caution is unchanged.",
- "sig": "c6c755286ca82f46c127756b9db44ace938c024bfea0c25a94d3f7b5303b5da80b88d8b2c1262f00c030b86bd7b0acecd87eb16f1f7a7f6bc28e563abb9e610d"
+ "version": "RC12.16",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_16.zip",
+ "sha256": "8b80e8aceca2107493706290ac926769f9c98b477bc46d50370263116f072ecd",
+ "notes": "The coach is told to plan to the last turn before it picks a move. Wins when the opponent retreats get their own check. Your deck name follows deck changes in SNAP. Repeated rules are reused, so matches should cost less. Snap caution is unchanged.",
+ "sig": "31209591c8d9c8d0bbb84836f69377e0200a9a9032a745966ed00261643b7f8fc7fee9139ca0205116cdb28849c76db18a30fcbd683a85d2db0176cf211a420c"
 }
