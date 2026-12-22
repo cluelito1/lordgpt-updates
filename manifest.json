@@ -1,7 +1,7 @@
 {
- "version": "RC12.10",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_10.zip",
- "sha256": "53779d2f2bc7bfea54311bf72b5e9e476238f8bb79231ae2bf470a81d0c06a7d",
- "notes": "RC12.10: final-turn snap safety (three unchecked SNAP: YES paths closed) and 29 more cards simulated (Odin, Absorbing Man, Mordred, Starbrand, Laufey, Destroyer and others). Includes RC12.9.",
- "sig": "ccecdecce63803376c5fe18686133816c50bc0fcdd8945ca0a886488cdd0dcb087e6676c605425cead259007b1e6673e0bbee11228a9dd1e891df7515b403502"
+ "version": "RC12.13",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_13.zip",
+ "sha256": "21c1e60b167e874fd66ad0e741461d472d5191e80371d9dc29673556250227c4",
+ "notes": "The simulator check now runs on many live turns it used to skip, final-turn checks are faster, and more cards are covered (includes RC12.11 and RC12.12). Snap caution is unchanged.",
+ "sig": "873ab48a69d9819b7be466b865f9ddfa96ecbd159ee3fe576dc3bcccb2021e0a74d934ec9e8445040584bd45b876c0121bbbd58a68d622c4a1fc7740c031fc04"
 }
