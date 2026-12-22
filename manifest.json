@@ -1,7 +1,7 @@
 {
- "version": "RC12.30",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_30.zip",
- "sha256": "0b0d7b5a7bddd78b94ec61995149ceb00ebadbf129751418c5c716dd19d7a7a9",
- "notes": "Cards that move are worked out exactly, yours and the opponent's. Heimdall, Arnim Zola, Viper, Red Guardian, Doctor Strange and others corrected beside Ongoing cards, and 20+ more cards exact when the board is read. One-time locations are plain once both sides have used them.",
- "sig": "872bd6202472dc54486ad268d5671fde036520dbeefd483cc243a79e6217dc580a273050fbd6ab0ba252b3214195208c1773087a054d3332ec7aeafd7522aa02"
+ "version": "RC12.31",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_31.zip",
+ "sha256": "de4903fd5465870edc08782af45cd475b24425b80eff4e5c16c481644fc8729c",
+ "notes": "RC12.31: a retreat counts as a loss and an opponent's retreat as a win, Infinity Stones tell the coach about Thanos, less overconfident last turns, cards revealed in the game's order, Mystique and Devil Dinosaur corrected.",
+ "sig": "ea3c8a6ae70f8aa0822145225de30daab2463fc674a90e491ebb188eb1b8287b5f7ba97f40b39f3a9eb5c6a3a57aae9a22b8481f04b677f6d3c8186f53afff0d"
 }
