@@ -1,7 +1,7 @@
 {
- "version": "RC12.23",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_23.zip",
- "sha256": "65ca510c44b9445bc498763b7138e3caf5d4006d68113853c78f01c3dc3343e0",
- "notes": "Better guesses at the opponent's next cards, learned from the opponents in your own match history (kept on this PC). The simulator now expects slightly stronger opponent plays, so win chances are more careful and snaps can show slightly less often.",
- "sig": "fd82fa31233ce572337d456f597b2e07707a742fc6cc01e4ae4672afa4e17d24959562d4a218ed77be8f969f4ec83edc75c21f1cef2e67ee7ba5b7df3b9c590d"
+ "version": "RC12.24",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_24.zip",
+ "sha256": "916331f69d4bd9fb1466e6327dfc8acb7988b0a359da40a0d64286d0f0f8fe12",
+ "notes": "The simulator now counts Shang-Chi, Killmonger and Elektra against Squirrels, Zombie Hordes and Monsters, understands lanes boosted by Klaw, Mister Fantastic or Iron Man, and counts the opponent's extra energy from locations. A wrong 'no free slots' note after a move is gone.",
+ "sig": "051f4477414a6c53b9b545c7d02f8edb0ca9200bac23d7b3c6f53ad7fb72469e2194c8f1825f9fbe9cdb269a2793d295310eb65049a7ad3783501f227a8bb003"
 }
