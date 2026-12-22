@@ -1,7 +1,7 @@
 {
- "version": "RC12.22",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_22.zip",
- "sha256": "1a633505ef93526ce2cfa2abf3170f6d36a41b69824d3f53d25746fde8ffa255",
- "notes": "Destroy decks: Nova, Wolverine and Colossus now react to every destroyer in the simulator. Sinister London copies count their On Reveal. Doctor Doom 2099's bots boost each other. Some of this was seen in real logged turns, the rest is tested but not yet seen live.",
- "sig": "2142f0a00c3d1d955f8c5f88d24dd1593af999615c73103f2941b86e56ee2e333b8414eb855fcac8c20f33638a13a992e3ebe64e45e45dc306d70fa36658b703"
+ "version": "RC12.23",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_23.zip",
+ "sha256": "65ca510c44b9445bc498763b7138e3caf5d4006d68113853c78f01c3dc3343e0",
+ "notes": "Better guesses at the opponent's next cards, learned from the opponents in your own match history (kept on this PC). The simulator now expects slightly stronger opponent plays, so win chances are more careful and snaps can show slightly less often.",
+ "sig": "fd82fa31233ce572337d456f597b2e07707a742fc6cc01e4ae4672afa4e17d24959562d4a218ed77be8f969f4ec83edc75c21f1cef2e67ee7ba5b7df3b9c590d"
 }
