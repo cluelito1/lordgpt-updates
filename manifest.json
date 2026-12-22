@@ -1,7 +1,7 @@
 {
- "version": "RC12.13",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_13.zip",
- "sha256": "21c1e60b167e874fd66ad0e741461d472d5191e80371d9dc29673556250227c4",
- "notes": "The simulator check now runs on many live turns it used to skip, final-turn checks are faster, and more cards are covered (includes RC12.11 and RC12.12). Snap caution is unchanged.",
- "sig": "873ab48a69d9819b7be466b865f9ddfa96ecbd159ee3fe576dc3bcccb2021e0a74d934ec9e8445040584bd45b876c0121bbbd58a68d622c4a1fc7740c031fc04"
+ "version": "RC12.14",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_14.zip",
+ "sha256": "ac382da64371e482aee34c5dd04c072c1df393983b696b2174a822e5a416ad2a",
+ "notes": "Your collection now updates itself from SNAP, with a new Best for you deck list built only from cards you own. The coach points out unused energy on the last turn and considers Shang-Chi. Snap caution is unchanged.",
+ "sig": "46e64b689f35ecff4c635030003b28bd08776f0ec9acd6f8d9fe6f714d6e2cfc367867015e79b6c9a9cabb85e1aae4d5be37d64ca96c4d6bcef81b77b281d90f"
 }
