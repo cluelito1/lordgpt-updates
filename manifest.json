@@ -1,7 +1,7 @@
 {
- "version": "RC12.19",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_19.zip",
- "sha256": "b819745afaf908f94fab32e1b3bf04b0896c524bce912d4053c9958cab5667d2",
- "notes": "RC12.19: one-click result for a match the coach could not read, Wrong advice button, your form, what is new after an update. Draft pick help works again. December 17 card numbers.",
- "sig": "4a010f6b5698b8d45cf51c01ca9054a5d3e08937f43b6e67cff53b7b7f5043d37f59887c83252a24cd9701af95946bdf96e35ae8b7bc11edec5da9ac40161e08"
+ "version": "RC12.20",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_20.zip",
+ "sha256": "513c17b2a39f4ce7703b8be3b7e44eeacda4333dff7241504d3607d61310dcc1",
+ "notes": "79 more cards simulated (Angel among them), 12 more locations worked out from the board, no retreat advice on the last turn when you still have a good chance, cubes in your form line, three crash fixes",
+ "sig": "b88f0f4de0cf88aa4aef59e70b9e5a91399f2022227a245c99a42cde92509a93f925727030f092c8a6713883b013c7aa4c70742d5c3c6b3e837700779010b609"
 }
