@@ -1,7 +1,7 @@
 {
- "version": "RC12.16",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_16.zip",
- "sha256": "8b80e8aceca2107493706290ac926769f9c98b477bc46d50370263116f072ecd",
- "notes": "The coach is told to plan to the last turn before it picks a move. Wins when the opponent retreats get their own check. Your deck name follows deck changes in SNAP. Repeated rules are reused, so matches should cost less. Snap caution is unchanged.",
- "sig": "31209591c8d9c8d0bbb84836f69377e0200a9a9032a745966ed00261643b7f8fc7fee9139ca0205116cdb28849c76db18a30fcbd683a85d2db0176cf211a420c"
+ "version": "RC12.17",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_17.zip",
+ "sha256": "86715c53ce9079f204b8af40f378aad51d3a922155b731214929cc72252283bb",
+ "notes": "RC12.17: a free review after every match, a self-check under Settings, a plan against Doom decks, and fixes for The Infinaut and one-time locations like Vormir.",
+ "sig": "b24e872e5bf805832d00fd3aaa79bbac786c0645898e9ad0e58e9e34e2e1d3513d037c10f67b59812acb043c657a3e38cd64fbf373c7f958f2d4b6e5ecef200b"
 }
