@@ -1,7 +1,7 @@
 {
- "version": "RC12.31",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_31.zip",
- "sha256": "de4903fd5465870edc08782af45cd475b24425b80eff4e5c16c481644fc8729c",
- "notes": "RC12.31: a retreat counts as a loss and an opponent's retreat as a win, Infinity Stones tell the coach about Thanos, less overconfident last turns, cards revealed in the game's order, Mystique and Devil Dinosaur corrected.",
- "sig": "ea3c8a6ae70f8aa0822145225de30daab2463fc674a90e491ebb188eb1b8287b5f7ba97f40b39f3a9eb5c6a3a57aae9a22b8481f04b677f6d3c8186f53afff0d"
+ "version": "RC12.32",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_32.zip",
+ "sha256": "e02cae9cbf8b2249c2240c489cb9fd9630a5725f6bf1f48206f3374922ff9171",
+ "notes": "RC12.32: turn 5 is planned together with turn 6 and a clearly better play is shown, the plan is kept on the last turn, War Machine lets you play cards anywhere.",
+ "sig": "724b7598a7f79525e2be5b89c18c03b813e0f45be948acc97fd036aadc125133405aac63d6513a742ef4a631d4d0765ec9793b01eb1cfbfd412bceb024b0fc0f"
 }
