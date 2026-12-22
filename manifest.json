@@ -1,7 +1,7 @@
 {
- "version": "RC12.26",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_26.zip",
- "sha256": "882158d907bd63fff78e3d506b3e0488fa351d88dfd6b159822878d848cbfb1f",
- "notes": "On the last turn the coach says SNAP: YES when the simulator gives you 90% or better, marked as an estimate. TVA games get their cube check on turn 4. No snap advice at Mount VeSPEWvius after turn 5.",
- "sig": "03480889c17fd45eb254d7005f99269dc0c395aefbdc38bb85211173bfff2f1c37bfd73b6bb4aa5782eef5cce22412c1b2743733b8ae6e216e7e460db937eb0a"
+ "version": "RC12.27",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_27.zip",
+ "sha256": "36f03ee8f1cbd0638149d21ad5b03ed06f882a9aa27615413fe70cb9fae0860f",
+ "notes": "The last 8 cards have a rule in the simulator now, all as estimates: Emperor Hulkling, Kang, Rama-Tut, Red Onslaught, Rogue Scion of Division, Sinister Six, Stryfe and Storm Horseman of Famine.",
+ "sig": "4b2e1e5927ea741aa41fc6d60e6cb1cff6f510eda020f351e47b8ce3ea4af5fb32e5e7960dd1387a84a33b951dde46bce74415e6dd66a0f6568b97cd53acf903"
 }
