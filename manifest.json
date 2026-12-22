@@ -1,7 +1,7 @@
 {
- "version": "RC12.17",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_17.zip",
- "sha256": "86715c53ce9079f204b8af40f378aad51d3a922155b731214929cc72252283bb",
- "notes": "RC12.17: a free review after every match, a self-check under Settings, a plan against Doom decks, and fixes for The Infinaut and one-time locations like Vormir.",
- "sig": "b24e872e5bf805832d00fd3aaa79bbac786c0645898e9ad0e58e9e34e2e1d3513d037c10f67b59812acb043c657a3e38cd64fbf373c7f958f2d4b6e5ecef200b"
+ "version": "RC12.18",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_18.zip",
+ "sha256": "63a48e235e76e440d64d96148ce27cd3eddd7c8344430379061ecff55e315b97",
+ "notes": "RC12.18: the simulator was checked against your real turns and more than ten rules were fixed (Ka-Zar, Hawkeye, Devil Dinosaur, Onslaught), crowded boards no longer hide the best play, and one-time locations are remembered.",
+ "sig": "fd3c7bf507a16b74ddb943bf65b26ebbe39acf459b360a360f245eac9dfe361b4e100870847e27828d57f6b24458452da10ad1a64a1494f2f97dc7d8720e730b"
 }
