@@ -1,7 +1,7 @@
 {
- "version": "RC12.21",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_21.zip",
- "sha256": "8f9ebf683226216817dbb63212a52f120a60da1e60693012b27b593622f021cc",
- "notes": "Cards already on the board keep working in the simulator (Wong, Silver Surfer, Spectrum, Sunspot, Havok and about 30 more), Skill cards leave the board after use, Colossus and Armor rules fixed.",
- "sig": "2e6f4fc9f58da3a7760b6a9b6f24e49f88ffb91f590f1ac9c614f1b26f2a2eff082b6a08251293d6d639f7235b716c5208dfaa75543879d37a7e51c3d0d9b30d"
+ "version": "RC12.22",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_22.zip",
+ "sha256": "1a633505ef93526ce2cfa2abf3170f6d36a41b69824d3f53d25746fde8ffa255",
+ "notes": "Destroy decks: Nova, Wolverine and Colossus now react to every destroyer in the simulator. Sinister London copies count their On Reveal. Doctor Doom 2099's bots boost each other. Some of this was seen in real logged turns, the rest is tested but not yet seen live.",
+ "sig": "2142f0a00c3d1d955f8c5f88d24dd1593af999615c73103f2941b86e56ee2e333b8414eb855fcac8c20f33638a13a992e3ebe64e45e45dc306d70fa36658b703"
 }
