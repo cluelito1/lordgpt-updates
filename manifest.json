@@ -1,7 +1,7 @@
 {
- "version": "RC12.33",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_33.zip",
- "sha256": "706d894492e5a109e8152c58c969b2cd55e613033b5f17c165481e150159c3a6",
- "notes": "RC12.33: a second opinion that can take a last-turn snap away, the turn 5 plan counts cards that hurt the opponent, the coach is told to use its Energy.",
- "sig": "88639361e245004fd42e20f40ee78f14edc4b171dafd73922cb7c70a4ae527a4a1e8c1a9d6770ba52073c50a35a90e679cc9390a7d0047fa6e241473ed9be80f"
+ "version": "RC12.34",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_34.zip",
+ "sha256": "817a318e5d84d1a07439dd197002eab84a5bcdc3c6aa2a344e945cf0949da57b",
+ "notes": "Mystique in play is worked out from your earlier turns and the totals on screen, Colossus counts as certain at more locations, opponents are expected to aim for the locations they can win, the second opinion also checks plays with a move, and a snap that is taken off always says why. Advice only.",
+ "sig": "4198bbea1e31efff50163a050ba5333407b83c171b2426e60fa148424385a44070470ac628b2626a516353361281f906d20cb6d7fe5c25327fc0c756c43d6405"
 }
