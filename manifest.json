@@ -1,7 +1,7 @@
 {
- "version": "RC12.18",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_18.zip",
- "sha256": "63a48e235e76e440d64d96148ce27cd3eddd7c8344430379061ecff55e315b97",
- "notes": "RC12.18: the simulator was checked against your real turns and more than ten rules were fixed (Ka-Zar, Hawkeye, Devil Dinosaur, Onslaught), crowded boards no longer hide the best play, and one-time locations are remembered.",
- "sig": "fd3c7bf507a16b74ddb943bf65b26ebbe39acf459b360a360f245eac9dfe361b4e100870847e27828d57f6b24458452da10ad1a64a1494f2f97dc7d8720e730b"
+ "version": "RC12.19",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_19.zip",
+ "sha256": "b819745afaf908f94fab32e1b3bf04b0896c524bce912d4053c9958cab5667d2",
+ "notes": "RC12.19: one-click result for a match the coach could not read, Wrong advice button, your form, what is new after an update. Draft pick help works again. December 17 card numbers.",
+ "sig": "4a010f6b5698b8d45cf51c01ca9054a5d3e08937f43b6e67cff53b7b7f5043d37f59887c83252a24cd9701af95946bdf96e35ae8b7bc11edec5da9ac40161e08"
 }
