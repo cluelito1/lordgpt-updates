@@ -1,7 +1,7 @@
 {
- "version": "RC12.20",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_20.zip",
- "sha256": "513c17b2a39f4ce7703b8be3b7e44eeacda4333dff7241504d3607d61310dcc1",
- "notes": "79 more cards simulated (Angel among them), 12 more locations worked out from the board, no retreat advice on the last turn when you still have a good chance, cubes in your form line, three crash fixes",
- "sig": "b88f0f4de0cf88aa4aef59e70b9e5a91399f2022227a245c99a42cde92509a93f925727030f092c8a6713883b013c7aa4c70742d5c3c6b3e837700779010b609"
+ "version": "RC12.21",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_21.zip",
+ "sha256": "8f9ebf683226216817dbb63212a52f120a60da1e60693012b27b593622f021cc",
+ "notes": "Cards already on the board keep working in the simulator (Wong, Silver Surfer, Spectrum, Sunspot, Havok and about 30 more), Skill cards leave the board after use, Colossus and Armor rules fixed.",
+ "sig": "2e6f4fc9f58da3a7760b6a9b6f24e49f88ffb91f590f1ac9c614f1b26f2a2eff082b6a08251293d6d639f7235b716c5208dfaa75543879d37a7e51c3d0d9b30d"
 }
