@@ -1,7 +1,7 @@
 {
- "version": "RC12.14",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_14.zip",
- "sha256": "ac382da64371e482aee34c5dd04c072c1df393983b696b2174a822e5a416ad2a",
- "notes": "Your collection now updates itself from SNAP, with a new Best for you deck list built only from cards you own. The coach points out unused energy on the last turn and considers Shang-Chi. Snap caution is unchanged.",
- "sig": "46e64b689f35ecff4c635030003b28bd08776f0ec9acd6f8d9fe6f714d6e2cfc367867015e79b6c9a9cabb85e1aae4d5be37d64ca96c4d6bcef81b77b281d90f"
+ "version": "RC12.15",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_15.zip",
+ "sha256": "f1ffe81e48efd35b5558b7f1e5a9f021fac3ff8f82b5fc25f732457318a83020",
+ "notes": "The window no longer freezes while the screen is read. New cards get their own deck ideas in Best for you. Your deck name always shows at the bottom. Snap caution is unchanged.",
+ "sig": "c6c755286ca82f46c127756b9db44ace938c024bfea0c25a94d3f7b5303b5da80b88d8b2c1262f00c030b86bd7b0acecd87eb16f1f7a7f6bc28e563abb9e610d"
 }
