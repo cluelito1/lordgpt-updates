@@ -1,7 +1,7 @@
 {
- "version": "RC12.32",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_32.zip",
- "sha256": "e02cae9cbf8b2249c2240c489cb9fd9630a5725f6bf1f48206f3374922ff9171",
- "notes": "RC12.32: turn 5 is planned together with turn 6 and a clearly better play is shown, the plan is kept on the last turn, War Machine lets you play cards anywhere.",
- "sig": "724b7598a7f79525e2be5b89c18c03b813e0f45be948acc97fd036aadc125133405aac63d6513a742ef4a631d4d0765ec9793b01eb1cfbfd412bceb024b0fc0f"
+ "version": "RC12.33",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_33.zip",
+ "sha256": "706d894492e5a109e8152c58c969b2cd55e613033b5f17c165481e150159c3a6",
+ "notes": "RC12.33: a second opinion that can take a last-turn snap away, the turn 5 plan counts cards that hurt the opponent, the coach is told to use its Energy.",
+ "sig": "88639361e245004fd42e20f40ee78f14edc4b171dafd73922cb7c70a4ae527a4a1e8c1a9d6770ba52073c50a35a90e679cc9390a7d0047fa6e241473ed9be80f"
 }
