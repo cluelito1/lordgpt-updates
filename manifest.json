@@ -1,7 +1,7 @@
 {
- "version": "RC12.25",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_25.zip",
- "sha256": "40b433f60f04119d29b06668a9b12ab6afc942ef42bd0387d1cb635af25f78c9",
- "notes": "The simulator checks boards two to three times faster, so it runs out of time less often on big last turns. Games ended early by TVA or Sandcastle get the full last-turn check. Fixes for High Voltage and Overdrive replies, and a points line for Sanctum Showdown; those modes are tested in replays only, not in live games yet.",
- "sig": "362e38eafe0681d6825911da21512e58a05d7810ef4a1b9f9c1399a1bf982c1c53e6afbb79343c2e5e8423581c4077173f552431ba7ed361831b3aca845d2c04"
+ "version": "RC12.26",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_26.zip",
+ "sha256": "882158d907bd63fff78e3d506b3e0488fa351d88dfd6b159822878d848cbfb1f",
+ "notes": "On the last turn the coach says SNAP: YES when the simulator gives you 90% or better, marked as an estimate. TVA games get their cube check on turn 4. No snap advice at Mount VeSPEWvius after turn 5.",
+ "sig": "03480889c17fd45eb254d7005f99269dc0c395aefbdc38bb85211173bfff2f1c37bfd73b6bb4aa5782eef5cce22412c1b2743733b8ae6e216e7e460db937eb0a"
 }
