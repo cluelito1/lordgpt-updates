@@ -1,7 +1,7 @@
 {
- "version": "RC12.24",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_24.zip",
- "sha256": "916331f69d4bd9fb1466e6327dfc8acb7988b0a359da40a0d64286d0f0f8fe12",
- "notes": "The simulator now counts Shang-Chi, Killmonger and Elektra against Squirrels, Zombie Hordes and Monsters, understands lanes boosted by Klaw, Mister Fantastic or Iron Man, and counts the opponent's extra energy from locations. A wrong 'no free slots' note after a move is gone.",
- "sig": "051f4477414a6c53b9b545c7d02f8edb0ca9200bac23d7b3c6f53ad7fb72469e2194c8f1825f9fbe9cdb269a2793d295310eb65049a7ad3783501f227a8bb003"
+ "version": "RC12.25",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_25.zip",
+ "sha256": "40b433f60f04119d29b06668a9b12ab6afc942ef42bd0387d1cb635af25f78c9",
+ "notes": "The simulator checks boards two to three times faster, so it runs out of time less often on big last turns. Games ended early by TVA or Sandcastle get the full last-turn check. Fixes for High Voltage and Overdrive replies, and a points line for Sanctum Showdown; those modes are tested in replays only, not in live games yet.",
+ "sig": "362e38eafe0681d6825911da21512e58a05d7810ef4a1b9f9c1399a1bf982c1c53e6afbb79343c2e5e8423581c4077173f552431ba7ed361831b3aca845d2c04"
 }
