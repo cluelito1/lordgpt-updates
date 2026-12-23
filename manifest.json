@@ -1,7 +1,7 @@
 {
- "version": "RC12.41",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_41.zip",
- "sha256": "de69867dfd891a40072b0ba30cc561c8248ce4459f1d2a5a20b6fc7e91fa7157",
- "notes": "Turn 4 is planned together with turns 5 and 6. Every finished Ranked match teaches the planner, and every lost one is checked move by move, free and on your PC (see Match memory).",
- "sig": "a1d31623c20e04bc0810f2daf51999010c9c62dc368c9ac08ddb0f4463d5ee368fdaf46987ca3996ef75d9805909c093bf24f8117c4f1619a6da741f33fe030b"
+ "version": "RC12.42",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_42.zip",
+ "sha256": "baf16b1edba5b42db958e0ad08de885658c25e9428a354a4feb3f70002f274f6",
+ "notes": "Turn 5 snap needs a real lead at two locations, picked game mode is saved, fixes from the independent audit",
+ "sig": "2881ee8933eb4608820bac7f1d04e49ae75351a51e8a8c471a8d11853f373f4b2bc30cf85e068566030e94c2b4eb7c2304459ec3665eafd69395c374d8ac7f0b"
 }
