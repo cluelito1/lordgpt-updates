@@ -1,7 +1,7 @@
 {
- "version": "RC12.40",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_40.zip",
- "sha256": "b6b4f1db07038fbca3f3a0c96c85caa64c871da9319bdca18780f3883371807e",
- "notes": "Turn 5: the better play is now also shown when created cards like Squirrel, Rock or Monster are in play. Less overconfident: games that ended in a retreat no longer count as an opponent who added nothing. Devil Dinosaur's hand bonus is counted once.",
- "sig": "39f213f85b28a5e659732e1c2379ac0ad68d242f58de64534119c009996a3cd472d3a570bec3b28c70205beea2cdabb2365360db30d7f7ec4a4cb2a1bef0c50d"
+ "version": "RC12.41",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_41.zip",
+ "sha256": "de69867dfd891a40072b0ba30cc561c8248ce4459f1d2a5a20b6fc7e91fa7157",
+ "notes": "Turn 4 is planned together with turns 5 and 6. Every finished Ranked match teaches the planner, and every lost one is checked move by move, free and on your PC (see Match memory).",
+ "sig": "a1d31623c20e04bc0810f2daf51999010c9c62dc368c9ac08ddb0f4463d5ee368fdaf46987ca3996ef75d9805909c093bf24f8117c4f1619a6da741f33fe030b"
 }
