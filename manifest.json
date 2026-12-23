@@ -1,7 +1,7 @@
 {
- "version": "RC12.42",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_42.zip",
- "sha256": "baf16b1edba5b42db958e0ad08de885658c25e9428a354a4feb3f70002f274f6",
- "notes": "Turn 5 snap needs a real lead at two locations, picked game mode is saved, fixes from the independent audit",
- "sig": "2881ee8933eb4608820bac7f1d04e49ae75351a51e8a8c471a8d11853f373f4b2bc30cf85e068566030e94c2b4eb7c2304459ec3665eafd69395c374d8ac7f0b"
+ "version": "RC12.43",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_43.zip",
+ "sha256": "69a6c9d0fdac650e3ea8853d5521b142ae765f77a70b7b1b81674f6095a1cd70",
+ "notes": "Every allowed play at Morag is checked, the loss check understands Sentinel",
+ "sig": "7d0054eeb08cb66b380f3b523b49e0c8bb04881b25e54ae8951322b8b1ab2f2493fd54699171327d05dda86f5c5f8a90312dde5263ab75952c459bb89a9f9d0a"
 }
