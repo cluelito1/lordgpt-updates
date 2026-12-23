@@ -1,7 +1,7 @@
 {
- "version": "RC12.39",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_39.zip",
- "sha256": "ff5ab0b594d1229269ec891da7db553729ffc4fffa284a7c04828307f9815d7c",
- "notes": "Draft: the best choice shows up by itself on every pick screen. The game mode is worked out by itself. Better last play when the simulator and past games agree, Draft turns 5 and 6 checked on Power, a turn 5 snap when ahead and nobody snapped, better guesses about the opponent.",
- "sig": "2b11e90e4444aac64223441889e71ccd97444f73489bce90b416badade33338914ecd40fb01b272a0f58ee7e34544a6c24f37000346c9a21f7ff77f1b5a0d100"
+ "version": "RC12.40",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_40.zip",
+ "sha256": "b6b4f1db07038fbca3f3a0c96c85caa64c871da9319bdca18780f3883371807e",
+ "notes": "Turn 5: the better play is now also shown when created cards like Squirrel, Rock or Monster are in play. Less overconfident: games that ended in a retreat no longer count as an opponent who added nothing. Devil Dinosaur's hand bonus is counted once.",
+ "sig": "39f213f85b28a5e659732e1c2379ac0ad68d242f58de64534119c009996a3cd472d3a570bec3b28c70205beea2cdabb2365360db30d7f7ec4a4cb2a1bef0c50d"
 }
