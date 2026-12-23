@@ -1,7 +1,7 @@
 {
- "version": "RC12.34",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_34.zip",
- "sha256": "817a318e5d84d1a07439dd197002eab84a5bcdc3c6aa2a344e945cf0949da57b",
- "notes": "Mystique in play is worked out from your earlier turns and the totals on screen, Colossus counts as certain at more locations, opponents are expected to aim for the locations they can win, the second opinion also checks plays with a move, and a snap that is taken off always says why. Advice only.",
- "sig": "4198bbea1e31efff50163a050ba5333407b83c171b2426e60fa148424385a44070470ac628b2626a516353361281f906d20cb6d7fe5c25327fc0c756c43d6405"
+ "version": "RC12.39",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_39.zip",
+ "sha256": "ff5ab0b594d1229269ec891da7db553729ffc4fffa284a7c04828307f9815d7c",
+ "notes": "Draft: the best choice shows up by itself on every pick screen. The game mode is worked out by itself. Better last play when the simulator and past games agree, Draft turns 5 and 6 checked on Power, a turn 5 snap when ahead and nobody snapped, better guesses about the opponent.",
+ "sig": "2b11e90e4444aac64223441889e71ccd97444f73489bce90b416badade33338914ecd40fb01b272a0f58ee7e34544a6c24f37000346c9a21f7ff77f1b5a0d100"
 }
