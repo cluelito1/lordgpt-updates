@@ -1,7 +1,7 @@
 {
- "version": "RC12.51",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_51.zip",
- "sha256": "47e439de3b088efea9267d48e6ce2bcea062c7c152ddf7349232ee23f9cd4adf",
- "notes": "Death, Skaar, Stature and Wilson Fisk are expected for what they really cost your opponent.",
- "sig": "f0e1c2bfd91d6fed02a8683b60b8ccfc51ecd1607bcf42d01c7b2ec024a619b62f5af2dcc198383ef943fc99e5b1e432d8b8355d9067ca8de0dbda557d4d2b0b"
+ "version": "RC12.52",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_52.zip",
+ "sha256": "775c64f7a0041076a4e0478711d4baba35b455f34a8e4dbc02b617351f28f498",
+ "notes": "A warning when a big card like Death has become cheap for your opponent.",
+ "sig": "0d0edc68f06784f32ba11050c6e781850b25a8ab72ec06bc6438136c97d20123414a7a14b6c8f6cef129b42382ba1a18630998b8b84b39434c3d6aa10f52730e"
 }
