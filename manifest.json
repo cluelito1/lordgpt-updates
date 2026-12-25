@@ -1,7 +1,7 @@
 {
- "version": "RC12.52",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_52.zip",
- "sha256": "775c64f7a0041076a4e0478711d4baba35b455f34a8e4dbc02b617351f28f498",
- "notes": "A warning when a big card like Death has become cheap for your opponent.",
- "sig": "0d0edc68f06784f32ba11050c6e781850b25a8ab72ec06bc6438136c97d20123414a7a14b6c8f6cef129b42382ba1a18630998b8b84b39434c3d6aa10f52730e"
+ "version": "RC12.53",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_53.zip",
+ "sha256": "c0745dc5f51e4221d6f92bbae04ba7d487ea3ffcccf2f950ee22fee2aa711a72",
+ "notes": "Fewer missed match results when you click the result away quickly.",
+ "sig": "9864a29c82d4a1480e8883596d2cd765ed7651701107a8983c5b6f221489f7389138c7c82b0dcec74bd1f1c8329b839fd6655f493515acced8ba6f23ffb4a209"
 }
