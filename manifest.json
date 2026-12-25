@@ -1,7 +1,7 @@
 {
- "version": "RC12.53",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_53.zip",
- "sha256": "c0745dc5f51e4221d6f92bbae04ba7d487ea3ffcccf2f950ee22fee2aa711a72",
- "notes": "Fewer missed match results when you click the result away quickly.",
- "sig": "9864a29c82d4a1480e8883596d2cd765ed7651701107a8983c5b6f221489f7389138c7c82b0dcec74bd1f1c8329b839fd6655f493515acced8ba6f23ffb4a209"
+ "version": "RC12.54",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_54.zip",
+ "sha256": "0a12f5160d414ffbe55b94b96f01c651b427b286b8d525433d7617ebc0b602e5",
+ "notes": "No snap on turn 5 when the trainer gives you less than 50 percent. Deadpool, Odin and Dracula worked out as they really are, many card and location rules corrected, simulator twice as fast.",
+ "sig": "628c67b8141f1aa4f0eccd233ab52bcf927fddc1bf6b7558b0a67dc050e69695d59407d9dc8a177e8bcc20fb25e0dedcbff46008bd74bcfa261b49341c4e4209"
 }
