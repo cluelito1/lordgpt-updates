@@ -1,7 +1,7 @@
 {
- "version": "RC12.47",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_47.zip",
- "sha256": "3855223b1c7617eaa1dcee3110368c0b5bc7955a43fb56462d7d77bd6731184c",
- "notes": "Cards that hit or move enemies wait for the reveal order, every simulated card has its own test, hurt cards count once.",
- "sig": "0ee80edeb8973e06ab79e1a0271541960687003622654756e169b6fef7ccd5978227e88f45bf668554c7103bd8796bd350b219a8f1ef7193651aa16530ff5204"
+ "version": "RC12.48",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_48.zip",
+ "sha256": "04bc85cd3d86a76470076995998a6cae24848d8fcf3c5832167942715bf56cca",
+ "notes": "Hospice, Panoptichron and Monster Metropolis count what your real boards showed. Every card and location tested from both sides.",
+ "sig": "959145781e63f18f601d3bce20c6d159ed131c8213b28af3b3db8c5119f59be48c10e59fe23b265d50f07530dcc5b99dc0e131f25af300022764ce06ee82dd04"
 }
