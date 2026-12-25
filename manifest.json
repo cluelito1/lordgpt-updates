@@ -1,7 +1,7 @@
 {
- "version": "RC12.46",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_46.zip",
- "sha256": "e1c50f675dc7473f8217c708f8f0c36816948d9cd712abde6d9cb273f13419ec",
- "notes": "The Nexus and Crown City certain when proven, Throne of Doom with Iron Man counted right, correcting cubes can no longer wipe them.",
- "sig": "e94198e877a13c8e6556efc2e0ac92f89890e4b86bd03fa27962917f71a8d64a8c092e79c9a1099c6c1269c46d11d3cee10c5d84fed06c6b37b85420e33c1208"
+ "version": "RC12.47",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_47.zip",
+ "sha256": "3855223b1c7617eaa1dcee3110368c0b5bc7955a43fb56462d7d77bd6731184c",
+ "notes": "Cards that hit or move enemies wait for the reveal order, every simulated card has its own test, hurt cards count once.",
+ "sig": "0ee80edeb8973e06ab79e1a0271541960687003622654756e169b6fef7ccd5978227e88f45bf668554c7103bd8796bd350b219a8f1ef7193651aa16530ff5204"
 }
