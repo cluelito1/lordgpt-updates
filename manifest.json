@@ -1,7 +1,7 @@
 {
- "version": "RC12.43",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_43.zip",
- "sha256": "69a6c9d0fdac650e3ea8853d5521b142ae765f77a70b7b1b81674f6095a1cd70",
- "notes": "Every allowed play at Morag is checked, the loss check understands Sentinel",
- "sig": "7d0054eeb08cb66b380f3b523b49e0c8bb04881b25e54ae8951322b8b1ab2f2493fd54699171327d05dda86f5c5f8a90312dde5263ab75952c459bb89a9f9d0a"
+ "version": "RC12.44",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_44.zip",
+ "sha256": "379546f1ce6fd99ce50be0bf5e0b1044f2598c7786461ce4c57e395e4fb9d7be",
+ "notes": "RC12.44: Moon Girl and Devil Dinosaur counted right, the coach's last play is kept unless another is clearly better, the right deck list when two decks are nearly the same, turns 4 and 5 shown once, and the fixes from LordGPT's audit.",
+ "sig": "02b83357cf82d64c55881683685b66e99618ff173ceb7e184c4b8efabf32e64701c7d94c74a9a8e70c4ddd056048b4f722b84d0d7826abcbbaa778e3ac362f08"
 }
