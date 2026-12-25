@@ -1,7 +1,7 @@
 {
- "version": "RC12.48",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_48.zip",
- "sha256": "04bc85cd3d86a76470076995998a6cae24848d8fcf3c5832167942715bf56cca",
- "notes": "Hospice, Panoptichron and Monster Metropolis count what your real boards showed. Every card and location tested from both sides.",
- "sig": "959145781e63f18f601d3bce20c6d159ed131c8213b28af3b3db8c5119f59be48c10e59fe23b265d50f07530dcc5b99dc0e131f25af300022764ce06ee82dd04"
+ "version": "RC12.49",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_49.zip",
+ "sha256": "2b70597a7154ebadb549cc2e3a17e83d4f4e392c408c1af01de24d1db67f9daa",
+ "notes": "Safer last-turn snaps: 90% from the simulator and your past games together. Cards your opponent gets from locations count.",
+ "sig": "978966b98d93f7b3f0ebd6860b2055d1ec5cac071dc7c9133964a0c24a76dc996919ef75d104881aa9dc2bef7218e3b9d9c16be1195c761a932af05e6d6e8f00"
 }
