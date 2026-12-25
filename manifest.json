@@ -1,7 +1,7 @@
 {
- "version": "RC12.44",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_44.zip",
- "sha256": "379546f1ce6fd99ce50be0bf5e0b1044f2598c7786461ce4c57e395e4fb9d7be",
- "notes": "RC12.44: Moon Girl and Devil Dinosaur counted right, the coach's last play is kept unless another is clearly better, the right deck list when two decks are nearly the same, turns 4 and 5 shown once, and the fixes from LordGPT's audit.",
- "sig": "02b83357cf82d64c55881683685b66e99618ff173ceb7e184c4b8efabf32e64701c7d94c74a9a8e70c4ddd056048b4f722b84d0d7826abcbbaa778e3ac362f08"
+ "version": "RC12.45",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_45.zip",
+ "sha256": "9ca15a8ee27af99f147ff855efa2a9336a3dce886a01fa9b3676d7002cea40df",
+ "notes": "News page with a log of updates, Knull counted right, new cards from their release day, Smithsonian Museum, losses by retreat checked, a better read of the opponent deck.",
+ "sig": "e493b68c8d20b9b6ed245ee52a0c6d97e6b2fea2bed5fe0e0c98acd83491d946b9c91d38ada5fe6c29e8d248e19ce2179ad9848309dcaa49eda33252e3fae106"
 }
