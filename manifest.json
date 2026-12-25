@@ -1,7 +1,7 @@
 {
- "version": "RC12.45",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_45.zip",
- "sha256": "9ca15a8ee27af99f147ff855efa2a9336a3dce886a01fa9b3676d7002cea40df",
- "notes": "News page with a log of updates, Knull counted right, new cards from their release day, Smithsonian Museum, losses by retreat checked, a better read of the opponent deck.",
- "sig": "e493b68c8d20b9b6ed245ee52a0c6d97e6b2fea2bed5fe0e0c98acd83491d946b9c91d38ada5fe6c29e8d248e19ce2179ad9848309dcaa49eda33252e3fae106"
+ "version": "RC12.46",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_46.zip",
+ "sha256": "e1c50f675dc7473f8217c708f8f0c36816948d9cd712abde6d9cb273f13419ec",
+ "notes": "The Nexus and Crown City certain when proven, Throne of Doom with Iron Man counted right, correcting cubes can no longer wipe them.",
+ "sig": "e94198e877a13c8e6556efc2e0ac92f89890e4b86bd03fa27962917f71a8d64a8c092e79c9a1099c6c1269c46d11d3cee10c5d84fed06c6b37b85420e33c1208"
 }
