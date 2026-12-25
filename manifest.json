@@ -1,7 +1,7 @@
 {
- "version": "RC12.49",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_49.zip",
- "sha256": "2b70597a7154ebadb549cc2e3a17e83d4f4e392c408c1af01de24d1db67f9daa",
- "notes": "Safer last-turn snaps: 90% from the simulator and your past games together. Cards your opponent gets from locations count.",
- "sig": "978966b98d93f7b3f0ebd6860b2055d1ec5cac071dc7c9133964a0c24a76dc996919ef75d104881aa9dc2bef7218e3b9d9c16be1195c761a932af05e6d6e8f00"
+ "version": "RC12.50",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_50.zip",
+ "sha256": "fc530a2f05bda768dbffa6fa32832d4a6925445b2fc06fb3fb0f8a3744077075",
+ "notes": "Last-turn moves by your opponent count as often as they really happen. API usage counts late replies.",
+ "sig": "ecfa616ff8f249225fa9abdf6de83c178a25e6b91b7305e5b7b41a2be6138833189d0ae6455f9087ac710dc9d25788676e3fb097248434dbcc3c43a8cd3f7507"
 }
