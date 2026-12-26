@@ -1,7 +1,7 @@
 {
- "version": "RC12.56",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_56.zip",
- "sha256": "a66a67554524f76fc17871b216b096a0c4ae37ebc8f3af9c59f3750525c369a0",
- "notes": "Turn 3 is planned ahead with turns 4 to 6, turn 4 steps in sooner, stricter turn 5 snaps, decks you met before are recognized live, a warning before the AI credits run out.",
- "sig": "11b81b3bc7d32e4a42fb2e4251293c72f21a22ae0afdbe6e477a72b71970d8c2c97f7fcd7673808996fb3660204d6dac917cb6c0a6f8cf8c3581e2994521070a"
+ "version": "RC12.57",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_57.zip",
+ "sha256": "5d6b1098f3aacf9bc39bb43c921480539e4ad875ca420328e930224477d63f34",
+ "notes": "Your own face-down cards count now, better plays are shown beside a DoomBot 2099, Captain Marvel's last flight is counted, misread card and location names are recognized.",
+ "sig": "442d8e22d3e381bc02a40eb1ec18551565b8d2618a5fcd60977160b2fc5a56030b56cb05a78b977630698848ea0ffa635e487f99ccc64740ff575b60626c9905"
 }
