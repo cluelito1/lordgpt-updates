@@ -1,7 +1,7 @@
 {
- "version": "RC12.55",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_55.zip",
- "sha256": "b92cbcc7a1eb3d797d1dbb882f5d32def2e1e9b26855fe70b254c458e8a67492",
- "notes": "RC12.55: results from the final board, No AI credits message with auto-resume, safer SNAP: YES, corrected card and location rules, Progress window",
- "sig": "8e1016077fceb5570d4c655e0218e81bed6800237121d6b54fd59f9776ad24e55e1eec15c3c32736c4380f806c8c654ba9da48f2c9dc596295b90eaff5350007"
+ "version": "RC12.56",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_56.zip",
+ "sha256": "a66a67554524f76fc17871b216b096a0c4ae37ebc8f3af9c59f3750525c369a0",
+ "notes": "Turn 3 is planned ahead with turns 4 to 6, turn 4 steps in sooner, stricter turn 5 snaps, decks you met before are recognized live, a warning before the AI credits run out.",
+ "sig": "11b81b3bc7d32e4a42fb2e4251293c72f21a22ae0afdbe6e477a72b71970d8c2c97f7fcd7673808996fb3660204d6dac917cb6c0a6f8cf8c3581e2994521070a"
 }
