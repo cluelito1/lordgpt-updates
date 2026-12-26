@@ -1,7 +1,7 @@
 {
- "version": "RC12.54",
- "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_54.zip",
- "sha256": "0a12f5160d414ffbe55b94b96f01c651b427b286b8d525433d7617ebc0b602e5",
- "notes": "No snap on turn 5 when the trainer gives you less than 50 percent. Deadpool, Odin and Dracula worked out as they really are, many card and location rules corrected, simulator twice as fast.",
- "sig": "628c67b8141f1aa4f0eccd233ab52bcf927fddc1bf6b7558b0a67dc050e69695d59407d9dc8a177e8bcc20fb25e0dedcbff46008bd74bcfa261b49341c4e4209"
+ "version": "RC12.55",
+ "zip": "https://raw.githubusercontent.com/cluelito1/lordgpt-updates/main/LordGPT_RC12_55.zip",
+ "sha256": "b92cbcc7a1eb3d797d1dbb882f5d32def2e1e9b26855fe70b254c458e8a67492",
+ "notes": "RC12.55: results from the final board, No AI credits message with auto-resume, safer SNAP: YES, corrected card and location rules, Progress window",
+ "sig": "8e1016077fceb5570d4c655e0218e81bed6800237121d6b54fd59f9776ad24e55e1eec15c3c32736c4380f806c8c654ba9da48f2c9dc596295b90eaff5350007"
 }
